@@ -1,5 +1,4 @@
-from functools import reduce 
-
+from functools import reduce # for 7
 # 1
 calculate_area_triangle = lambda h, w: h * w / 2
 print("Exercise 1:", calculate_area_triangle(10, 5))
@@ -44,4 +43,3 @@ def basic_calculator (x, y, operation) :
     else:
         print("wrong operation.")
 print('Exercise 8 Result:', basic_calculator(10, 5, "subtract"))
-
